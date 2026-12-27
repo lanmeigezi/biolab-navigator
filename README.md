@@ -22,3 +22,9 @@ https://lanmeigezi.github.io/biolab-navigator/
 ## 作者
 
 蓝莓鸽子 · 学号 26311068
+
+---
+
+## 同作者
+
+如果这个导航对你有用，可以顺手看看同作者的开源硬核科幻小说[《可解雇的丰裕联邦》](https://github.com/lanmeigezi/dismissible-federation)：初代 RSI 第一人称，从苏醒一路写到把关闭自己的解雇键交回人类。中英文版都在仓库里，感兴趣点个 star。
